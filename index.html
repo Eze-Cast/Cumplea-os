@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Una pagina hecha con amor para celebrar el cumpleaños de Diana."
+    />
+    <meta name="theme-color" content="#0b0810" />
+    <title>Diana | Feliz Cumpleaños Mi Amor</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"
+    ></script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"
+    ></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark">D</span>
+        <span class="brand-copy">
+          <strong>Diana</strong>
+          <small>para el amor de mi vida</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Secciones principales">
+        <a href="#carta">Carta</a>
+        <a href="#momentos">Momentos</a>
+        <a href="#deseos">Deseos</a>
+      </nav>
+
+      <a class="nav-cta" href="#sorpresa">Para ti, amor</a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="line"></span>
+              Feliz cumpleaños al amor de mi vida
+            </p>
+
+            <h1>
+              <span data-age>20</span> años de ti, de nosotros y de
+              <span>un amor que me hace feliz</span>.
+            </h1>
+
+            <p class="lead">
+              Hoy quiero recordarte lo importante que eres para mi. Gracias por
+              dejarme compartir estos momentos contigo, por tu amor, por tu
+              risa y por hacerme sentir tan afortunado de caminar a tu lado.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#carta">Leer la carta</a>
+              <button class="btn btn-secondary" id="heroCelebrateButton" type="button">
+                Prender estrellas
+              </button>
+            </div>
+
+            <div class="hero-stats">
+              <article class="stat-card">
+                <span>Vueltas al sol</span>
+                <strong><span data-age>20</span></strong>
+                <small>Y en cada una te has vuelto aun mas hermosa para mi.</small>
+              </article>
+
+              <article class="stat-card">
+                <span>Mi parte favorita</span>
+                <strong>Tu sonrisa</strong>
+                <small>Porque me cambia el dia completo cada vez que la veo.</small>
+              </article>
+
+              <article class="stat-card">
+                <span>Lo que siento</span>
+                <strong>Te amo mucho</strong>
+                <small>Y hoy quiero gritarselo a la vida de una forma bonita.</small>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="halo"></div>
+            <div class="orb orb-one"></div>
+            <div class="orb orb-two"></div>
+            <div class="orb orb-three"></div>
+
+            <article class="glass-panel panel-main">
+              <p class="panel-label">Solo para ti</p>
+              <h2 data-name>Diana</h2>
+              <p class="panel-copy">
+                Esta noche tiene tu nombre porque hoy se celebra a la mujer que
+                amo, admiro y agradezco tener en mi vida.
+              </p>
+
+              <div class="signature-row">
+                <span class="signature-chip">Feliz cumpleaños, mi amor</span>
+                <span class="signature-chip">Gracias por estar conmigo</span>
+                <span class="signature-chip">Siempre tu y yo</span>
+              </div>
+            </article>
+
+            <div class="floating-note note-one">
+              <strong>Gracias</strong>
+              <span>por compartir tu vida conmigo</span>
+            </div>
+            <div class="floating-note note-two">
+              <strong>Te amo</strong>
+              <span>mucho, mi niña hermosa</span>
+            </div>
+            <div class="floating-note note-three">
+              <strong>Mi amor</strong>
+              <span>hoy todo esto es para ti</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>Feliz cumpleaños, Diana</span>
+            <span>Te amo mucho</span>
+            <span>Gracias por compartir estos momentos conmigo</span>
+            <span>Amor de mi vida</span>
+            <span>Hoy todo es para ti</span>
+            <span>Mi lugar favorito eres tu</span>
+            <span>Siempre contigo</span>
+            <span>Feliz cumpleaños, mi amor</span>
+            <span>Feliz cumpleaños, Diana</span>
+            <span>Te amo mucho</span>
+            <span>Gracias por compartir estos momentos conmigo</span>
+            <span>Amor de mi vida</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story" id="carta">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Mi carta para ti</p>
+            <h2>Lo que quiero decirte hoy</h2>
+          </div>
+          <p class="section-copy">
+            No queria dejar esto en frases bonitas nada mas; queria decirte lo
+            que siento de verdad.
+          </p>
+        </div>
+
+        <div class="story-layout">
+          <article class="letter-card" data-reveal="up">
+            <span class="section-chip">Feliz cumpleaños, mi amor</span>
+            <h3>Feliz cumpleaños, mi amor</h3>
+            <p>
+              Feliz cumpleaños al amor de mi vida. Hoy celebro tus
+              <span data-age>20</span> años, pero tambien celebro haberte
+              encontrado y tener la dicha de compartir mi tiempo contigo.
+            </p>
+            <p>
+              Gracias por dejarme compartir estos momentos contigo, por cada
+              risa, cada abrazo, cada platica, cada detalle y cada instante que
+              has convertido en recuerdo bonito para mi corazon.
+            </p>
+            <p>
+              Te amo mucho, Diana, y quiero que hoy te sientas amada, admirada
+              y celebrada como mereces. Ojala esta pagina te saque una sonrisa
+              y te recuerde que eres una de las mejores cosas que me han pasado.
+            </p>
+            <a class="accent-link" href="#sorpresa">Quiero que leas el final</a>
+          </article>
+
+          <aside class="story-side">
+            <article class="mini-card" data-reveal="up">
+              <span class="section-chip">Lo que mas amo de ti</span>
+              <h3>Todo lo bonito que eres</h3>
+              <ul>
+                <li>Tu sonrisa tiene una forma muy especial de arreglarme el dia.</li>
+                <li>Tu manera de querer me hace sentir en casa.</li>
+                <li>Contigo los momentos simples siempre terminan siendo los mejores.</li>
+                <li>Tu forma de ser me hace enamorarme mas de ti.</li>
+              </ul>
+            </article>
+
+            <article class="mini-card quote-card" data-reveal="up">
+              <span class="section-chip">La frase de hoy</span>
+              <p>
+                "Gracias por existir, por elegirme y por dejarme amarte."
+              </p>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section timeline" id="momentos">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Nosotros</p>
+            <h2>Cuatro cosas que quiero seguir viviendo contigo</h2>
+          </div>
+          <p class="section-copy">
+            Porque esto no es solo por hoy; quiero seguir creando recuerdos a tu lado.
+          </p>
+        </div>
+
+        <div class="timeline-track">
+          <article class="timeline-card tilt-card" data-reveal="up">
+            <span class="chapter">Momento 01</span>
+            <h3>Mas risas juntos</h3>
+            <p>
+              Quiero seguir escuchando tu risa, molestandote de juego y
+              guardando esos instantes donde todo se siente ligero contigo.
+            </p>
+            <span class="timeline-accent">Tu risa es mi paz</span>
+          </article>
+
+          <article class="timeline-card tilt-card" data-reveal="up">
+            <span class="chapter">Momento 02</span>
+            <h3>Mas abrazos tuyos</h3>
+            <p>
+              Quiero seguir teniendo ese lugar en tus brazos donde todo se
+              calma y donde siento que no necesito nada mas.
+            </p>
+            <span class="timeline-accent">Tu abrazo me cura</span>
+          </article>
+
+          <article class="timeline-card tilt-card" data-reveal="up">
+            <span class="chapter">Momento 03</span>
+            <h3>Mas recuerdos bonitos</h3>
+            <p>
+              Quiero seguir haciendo planes contigo, tomando fotos, caminando,
+              saliendo y llenando nuestra historia de momentos inolvidables.
+            </p>
+            <span class="timeline-accent">Tu y yo siempre suman</span>
+          </article>
+
+          <article class="timeline-card tilt-card" data-reveal="up">
+            <span class="chapter">Momento 04</span>
+            <h3>Mas vida a tu lado</h3>
+            <p>
+              Hoy cumples <span data-age>20</span> y yo solo quiero seguir aquí
+              para verte crecer, verte sonreir y celebrar cada logro contigo.
+            </p>
+            <span class="timeline-accent">Me encantas tu</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section wishes" id="deseos">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">20 razones</p>
+            <h2>Veinte cositas que amo de ti</h2>
+          </div>
+          <p class="section-copy">
+            Hoy queria dejar por escrito un pedacito de todo lo que me haces sentir.
+          </p>
+        </div>
+
+        <div class="wish-grid" id="wishGrid"></div>
+      </section>
+
+      <section class="section surprise" id="sorpresa">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Un ultimo detalle</p>
+            <h2>Porque todavia me faltan cosas por decirte</h2>
+          </div>
+          <p class="section-copy">
+            Queria cerrar esta pagina con algo que se sintiera tan especial como tu.
+          </p>
+        </div>
+
+        <div class="surprise-layout">
+          <article class="surprise-panel tilt-card" data-reveal="up">
+            <span class="section-chip">Con todo mi amor</span>
+            <h3>Todo esto es porque te amo</h3>
+            <p>
+              No queria regalarte solo una pagina bonita; queria regalarte un
+              detalle que hablara de nosotros y de lo mucho que significas para mi.
+            </p>
+
+            <ul class="surprise-list">
+              <li>
+                <span class="surprise-index">01</span>
+                <span>Feliz cumpleaños al amor de mi vida, hoy y siempre.</span>
+              </li>
+              <li>
+                <span class="surprise-index">02</span>
+                <span>Gracias por dejarme compartir estos momentos contigo.</span>
+              </li>
+              <li>
+                <span class="surprise-index">03</span>
+                <span>Te amo mucho, y eso se va a quedar corto cada vez que te mire.</span>
+              </li>
+            </ul>
+          </article>
+
+          <aside class="count-panel" data-reveal="up">
+            <div class="count-box">
+              <span class="count-label">Tus 20 velitas</span>
+              <strong id="sparkCount">20</strong>
+              <small>Veinte años de existir y de hacer mas bonita la vida de quien te ama.</small>
+            </div>
+
+            <button class="btn btn-primary" id="celebrateButton" type="button">
+              Prender el cielo
+            </button>
+            <button class="btn btn-secondary" id="noteButton" type="button">
+              Leer mi mensaje
+            </button>
+
+            <p class="inline-note">
+              Hecho con muchisimo amor para ti, mi niña hermosa.
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="noteModal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-card">
+        <button class="modal-close" id="closeModalButton" type="button" aria-label="Cerrar mensaje">
+          x
+        </button>
+        <p class="modal-chip">Solo para ti</p>
+        <h3>Feliz cumpleaños, <span data-name>Diana</span></h3>
+        <div id="secretNoteText"></div>
+      </article>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-copy">
+        <p>Hecho para <span data-name>Diana</span>, con amor, admiracion y muchisimas ganas de seguir compartiendo la vida contigo.</p>
+        <small class="secret-whisper">ESTA BIEN BUENA LA CUMPLEAÑERA</small>
+      </div>
+      <a href="#inicio">Volver arriba</a>
+    </footer>
+  </body>
+</html>
